@@ -1,12 +1,16 @@
+<div align="center">
+  <img src="./anime-coding.gif" width="600" alt="Mridul Tiwari" />
+</div>
+
 # Mridul Tiwari
 
 **AI and Full-Stack Developer | LLM Evaluation, RAG & Voice AI**
 
 I build and test LLM features end to end. Software engineering intern at [Hetairoi](https://www.hetairoi.xyz), a US engineering studio. BS in Data Science and Applications, IIT Madras (2025–2029). Based in India; open to 2027 internships.
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,nodejs,react,nextjs,fastapi,postgres,git&perline=9" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=py,ts,js,nodejs,react,nextjs,fastapi,postgres,tailwind,git&perline=10" alt="Tech stack" />
 
-## Selected Work at Hetairoi
+## Selected Work
 
 * **AI grader evaluation:** a locked 40-case test set, hashed before any model call; the grader accepted 0 of 12 wrong answers.
 * **Grounded interview coach (RAG):** questions and feedback from a candidate's own code or PDFs; feedback quoting text not in the source is rejected.
@@ -17,4 +21,15 @@ I build and test LLM features end to end. Software engineering intern at [Hetair
 
 **[SpeakSpin](https://github.com/mridul3975/Speakspin)** · [live demo](https://speakspin-nine.vercel.app): live 1-v-1 speaking battles judged by AI, with real-time matchmaking over Socket.IO, Whisper transcription and parallel LLM scoring.
 
-**Contact:** mridul3975@gmail.com · [LinkedIn](https://www.linkedin.com/in/mriduldev)
+## Languages and Problem Solving
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mridul3975&layout=compact&hide_border=true&langs_count=6&theme=tokyonight" alt="Most used languages" />
+  <a href="https://leetcode.com/jsonmridul"><img height="165" src="https://leetcard.jacoblin.cool/jsonmridul?theme=dark&font=baloo" alt="LeetCode stats" /></a>
+</p>
+
+## Contact
+
+<a href="https://www.linkedin.com/in/mriduldev"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/jsonmridul"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="mailto:mridul3975@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
