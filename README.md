@@ -5,9 +5,7 @@
 
 # Mridul Tiwari
 
-### 🚀 Developer • AI/ML Enthusiast • Problem Solver
-
-
+### 🚀 AI & Full-Stack Developer • RAG, LLM Evaluation, Voice AI
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=mridul3975&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
@@ -27,14 +25,13 @@
 
 ## 👨‍💻 About Me
 
-I'm a developer from **India** passionate about building software, solving challenging problems, and exploring **Artificial Intelligence and Machine Learning**.
+I build and test LLM features end to end: RAG over a user's own code and documents, AI graders checked against locked test sets, and voice interviews in English and Hinglish. Based in **India**.
 
-- 🔭 Currently working on **AI / ML and software projects**
-- 🌱 Currently learning **Machine Learning, Data Structures & Algorithms**
-- 💻 Interested in **Software Engineering, AI/ML and Backend Development**
-- 🧠 I enjoy solving algorithmic problems and understanding how systems work
-- 🤝 Open to interesting projects and collaborations
-- ⚡ Always learning, building and experimenting
+- 💼 **Software Engineering Intern, [Hetairoi Consulting](https://www.hetairoi.xyz)** (US AI and software firm, Jan–Feb 2026): built internal AI tools for coding assessments and voice mock interviews (that code is private)
+- 🎓 **BS in Data Science and Applications, IIT Madras** (2025–2029)
+- 🚀 Built and shipped **[SpeakSpin](https://github.com/mridul3975/Speakspin)** ([live demo](https://speakspin-nine.vercel.app)): live 1-v-1 speaking battles judged by AI, with real-time matchmaking over Socket.IO, Whisper speech-to-text and parallel LLM scoring
+- 🌱 Currently learning **Machine Learning, Deep Learning and Data Structures & Algorithms**
+- 🤝 Looking for a paid AI or software engineering internship in 2027, remote or in India
 
 ---
 
@@ -43,26 +40,24 @@ I'm a developer from **India** passionate about building software, solving chall
 ### 💻 Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,javascript,typescript,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,html,css" />
 </p>
 
 ### ⚙️ Frameworks & Libraries
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,django,flask" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi" />
 </p>
 
 ### 🗄️ Databases & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=postgres,git,github,vscode" />
 </p>
 
 ### 🤖 AI / Data
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
-</p>
+LLM APIs (Gemini, Groq) · structured outputs · speech-to-text (Whisper) · keyword-retrieval RAG with citation checks
 
 ---
 
@@ -86,7 +81,6 @@ I'm a developer from **India** passionate about building software, solving chall
 
 ---
 
-
 # 🧠 Problem Solving
 
 <div align="center">
@@ -105,17 +99,15 @@ I'm a developer from **India** passionate about building software, solving chall
 
 <div align="center">
 
-`Data Structures & Algorithms`  
-↓  
-`Dynamic Programming`  
-↓  
-`Greedy Algorithms`  
-↓  
-`Graph Algorithms`  
-↓  
-`Machine Learning`  
-↓  
-`AI / ML Engineering`
+`Data Structures & Algorithms`
+↓
+`Machine Learning`
+↓
+`Deep Learning & Generative AI`
+↓
+`LLM Evaluation & RAG`
+↓
+`AI Engineering`
 
 </div>
 
@@ -125,17 +117,15 @@ I'm a developer from **India** passionate about building software, solving chall
 
 <div align="center">
 
-🤖 **AI / Machine Learning**
+🤖 **LLM Features: RAG & Evaluation**
+
+🎙️ **Voice AI (English & Hinglish)**
 
 ⚙️ **Backend Systems**
 
 🌐 **Full-Stack Applications**
 
-🧩 **Algorithmic Solutions**
-
-📊 **Data & ML Projects**
-
-🚀 **Developer Tools**
+🧩 **Real-Time Apps**
 
 </div>
 
