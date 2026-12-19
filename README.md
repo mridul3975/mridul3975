@@ -17,9 +17,13 @@ I build and test LLM features end to end. Software engineering intern at [Hetair
 * **Code-review practice platform:** about 150 exercises graded by fixed rules on 5 dimensions, plus timed tests with an AI review in under 3 s.
 * **Voice mock interviews:** spoken questions on a candidate's own GitHub code; Whisper on Groq transcribes a 1-minute answer in 1.1 s.
 
-## Project
+## Projects
 
-**[SpeakSpin](https://github.com/mridul3975/Speakspin)** · [live demo](https://speakspin-nine.vercel.app): live 1-v-1 speaking battles judged by AI, with real-time matchmaking over Socket.IO, Whisper transcription and parallel LLM scoring.
+* **[SpeakSpin](https://github.com/mridul3975/Speakspin)** · [live demo](https://speakspin-nine.vercel.app): live 1-v-1 speaking battles judged by AI, with real-time matchmaking over Socket.IO, Whisper transcription and parallel LLM scoring.
+* **[agentic-rag-project](https://github.com/mridul3975/agentic-rag-project)** · [live demo](https://agentic-rag-project.vercel.app): ask questions about your own PDFs and docs; hand-built retrieval (word vectors and cosine similarity) feeding an LLM that answers only from the source.
+* **[FALCONE](https://github.com/mridul3975/FALCONE)**: real-time chat on Bun's native WebSockets, with rooms, friend and message requests, read receipts and Gemini replies in chat.
+* **[PENGUIN](https://github.com/mridul3975/PENGUIN)** · [live demo](https://penguin-drab-iota.vercel.app): event platform on React, Express and PostgreSQL (Drizzle), with JWT auth, roles and transactional bookings.
+* **[LockIn](https://github.com/mridul3975/LockIn)** · [live demo](https://lock-in-ten-gules.vercel.app): local-first habit and sleep tracker on Next.js, with Google sign-in and cloud sync.
 
 ## Problem Solving
 
