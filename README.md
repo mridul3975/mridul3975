@@ -21,10 +21,9 @@ I build and test LLM features end to end. Software engineering intern at [Hetair
 
 **[SpeakSpin](https://github.com/mridul3975/Speakspin)** · [live demo](https://speakspin-nine.vercel.app): live 1-v-1 speaking battles judged by AI, with real-time matchmaking over Socket.IO, Whisper transcription and parallel LLM scoring.
 
-## Languages and Problem Solving
+## Problem Solving
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mridul3975&layout=compact&hide_border=true&langs_count=6&theme=tokyonight" alt="Most used languages" />
   <a href="https://leetcode.com/jsonmridul"><img height="165" src="https://leetcard.jacoblin.cool/jsonmridul?theme=dark&font=baloo" alt="LeetCode stats" /></a>
 </p>
 
